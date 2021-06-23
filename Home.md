@@ -35,3 +35,4 @@ The mongoose is utilized to connect to the MongoDB in the backend section of the
 
 <h3>Results:</h3>
 Goal 1: Finding the second most common word per trending topic
+![](https://github.com/Manikantacb/Analyzing-the-Daily-Trends-on-Twitter/blob/main/Result1-1.png)
